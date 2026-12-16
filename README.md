@@ -4,7 +4,7 @@ Native Linux FastCGI diagnostic client. GPL-3.0-only. Standard library only.
 
 ## Build
 
-Target Go 1.27; compatible with Go 1.23 or later. Tested with Go 1.23.2.
+Target Go 1.27; compatible with Go 1.23 or later.
 
 ```sh
 go test ./...
